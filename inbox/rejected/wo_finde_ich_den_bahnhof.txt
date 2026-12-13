@@ -1,0 +1,11 @@
+Rejected on 2026-12-13 (design check failed).
+
+Video: wo_finde_ich_den_bahnhof.mp4 (regular) — "Wo finde ich den Bahnhof?" / "أين أجد محطة القطار؟"
+Reference: buffer/2026-12-14/der_bus_kommt_gleich.mp4
+
+Reason: the fonts do not match the published videos.
+- German sentence uses a different, thinner and wider serif typeface (with a "fi" ligature) instead of the bold serif used in all published regular videos.
+- Arabic translation uses a different, heavier/bolder typeface and larger size than the published ones.
+Background, house, books, icons, title, logo, layout, resolution, audio and duration all match.
+
+Fix: re-render with the same German and Arabic fonts/weights/sizes as der_bus_kommt_gleich.mp4, then put it back in inbox/regular/.
