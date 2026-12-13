@@ -1,0 +1,7 @@
+Rejected on 2026-12-13 (design check failed, 2nd render, commit cf1fb58).
+
+Arabic translation: now matches the published videos (OK).
+German sentence: still a different typeface. Liberation Serif Bold (Times-like) is used, while all published regular videos use a tighter serif with a higher x-height and slightly negative letter spacing. The line is also wider than in the reference (about 1000px vs about 810px for a similar-length sentence).
+
+Reference: buffer/2026-12-14/der_bus_kommt_gleich.mp4 (also kann_ich_mit_karte_zahlen.mp4, ich_brauche_einen_termin.mp4).
+Fix: find the exact German font used by the original template (closest candidates in a quick test: Newsreader SemiBold or Frank Ruhl Libre SemiBold with tight tracking, not confirmed), re-render, and put it back in inbox/regular/.
