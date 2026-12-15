@@ -1,0 +1,7 @@
+Duplicate (checked 2026-12-15).
+
+Video: wo_finde_ich_den_bahnhof.mp4 (regular) — "Wo finde ich den Bahnhof?" / "أين أجد محطة القطار؟"
+The same sentence, same type (regular), is already scheduled in Buffer for 2026-12-16
+(Facebook 15:00, Instagram 18:00, TikTok 23:00 Istanbul) using buffer/2026-12-16/wo_finde_ich_den_bahnhof.mp4.
+Not scheduled again. The new render passed the design check, so if you want the new render to replace
+the scheduled one, swap the file in buffer/2026-12-16/ before it goes out.
