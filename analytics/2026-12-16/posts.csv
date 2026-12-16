@@ -1,0 +1,39 @@
+platform,type,sent,sentence,views,Reactions,Comments,Shares,Saves,eng,eng_rate_%,avg_watch_s,age_h,via,slot,mature
+facebook,regular,2026-12-11 15:00:00,"Ich bin unterwegs (11/12, مستنتج)",41239.0,1871.0,14.0,71.0,,1956.0,4.74,,107.05,network,15:00,True
+facebook,interactive,2026-12-11 23:30:00,"Ich verstehe das nicht (11/12, مستنتج)",457.0,18.0,1.0,0.0,,19.0,4.16,,98.55,network,23:30,True
+facebook,regular,2026-12-12 15:02:00,Ich verstehe nicht,6044.0,343.0,1.0,13.0,,357.0,5.91,,83.01666666666667,buffer,15:00,True
+facebook,interactive,2026-12-12 23:30:00,Wo ist die Toilette,507.0,25.0,3.0,0.0,,28.0,5.52,,74.55,buffer,23:30,True
+facebook,regular,2026-12-13 15:02:00,Ich brauche einen Termin,11207.0,468.0,6.0,14.0,,488.0,4.35,,59.016666666666666,buffer,15:00,True
+facebook,interactive,2026-12-13 23:31:00,Wie viel kostet das,395.0,17.0,1.0,1.0,,19.0,4.81,,50.53333333333333,buffer,23:30,True
+facebook,regular,2026-12-14 15:04:00,Der Bus kommt gleich,1076.0,50.0,2.0,3.0,,55.0,5.11,,34.983333333333334,buffer,15:00,True
+facebook,interactive,2026-12-14 23:31:00,Ich hätte gern einen Kaffee,681.0,20.0,1.0,0.0,,21.0,3.08,,26.533333333333335,buffer,23:30,True
+facebook,regular,2026-12-15 15:04:00,Kann ich mit Karte zahlen,385.0,14.0,0.0,2.0,,16.0,4.16,,10.983333333333333,buffer,15:00,False
+facebook,interactive,2026-12-15 23:31:00,Ich brauche Hilfe,64.0,0.0,0.0,1.0,,1.0,1.56,,2.533333333333333,buffer,23:30,False
+instagram,interactive,2026-12-11 09:01:00,"Ich verstehe das nicht (11/12, مستنتج)",2162.0,34.0,2.0,6.0,8.0,50.0,2.31,6.42,117.05,network,09:00,True
+instagram,regular,2026-12-11 18:01:00,"Ich bin unterwegs (11/12, مستنتج)",63477.0,1867.0,12.0,741.0,1396.0,4016.0,6.33,7.44,108.05,network,18:00,True
+instagram,interactive,2026-12-12 09:01:00,Wo ist die Toilette,870.0,20.0,2.0,3.0,4.0,29.0,3.33,8.05,93.05,buffer,09:00,True
+instagram,regular,2026-12-12 18:06:00,Ich verstehe nicht,1375.0,45.0,1.0,12.0,24.0,82.0,5.96,12.15,83.96666666666667,buffer,18:00,True
+instagram,interactive,2026-12-13 09:01:00,Wie viel kostet das,587.0,13.0,2.0,2.0,1.0,18.0,3.07,7.26,69.05,buffer,09:00,True
+instagram,regular,2026-12-13 18:04:00,Ich brauche einen Termin,1092.0,39.0,1.0,11.0,19.0,70.0,6.41,12.99,60.0,buffer,18:00,True
+instagram,regular,2026-12-14 18:10:00,Der Bus kommt gleich,680.0,21.0,0.0,5.0,7.0,33.0,4.85,6.94,35.9,buffer,18:00,True
+instagram,interactive,2026-12-15 09:03:00,Ich brauche Hilfe,495.0,9.0,4.0,1.0,1.0,15.0,3.03,4.78,21.016666666666666,buffer,09:00,False
+instagram,regular,2026-12-15 18:08:00,Kann ich mit Karte zahlen,614.0,15.0,0.0,6.0,4.0,25.0,4.07,5.7,11.933333333333334,buffer,18:00,False
+instagram,interactive,2026-12-16 09:03:00,Sprechen Sie Englisch,,,,,,0.0,,,-83.33333333333333,buffer,09:00,False
+tiktok,interactive,2026-12-11 20:00:00,Ich verstehe das nicht,482.0,28.0,1.0,0.0,,29.0,6.02,5.87,102.5,network,20:00,True
+tiktok,regular,2026-12-11 23:00:00,Ich bin unterwegs,668.0,72.0,1.0,5.0,,78.0,11.68,9.42,99.5,network,23:00,True
+tiktok,interactive,2026-12-12 20:05:00,Wo ist die Toilette,139.0,11.0,1.0,0.0,,12.0,8.63,4.41,78.41666666666667,buffer,20:00,True
+tiktok,regular,2026-12-12 23:03:00,Ich verstehe nicht,126.0,10.0,0.0,0.0,,10.0,7.94,5.17,75.45,buffer,23:00,True
+tiktok,interactive,2026-12-13 20:05:00,Wie viel kostet das,121.0,10.0,0.0,0.0,,10.0,8.26,3.37,54.416666666666664,buffer,20:00,True
+tiktok,regular,2026-12-13 23:04:00,Ich brauche einen Termin,131.0,12.0,0.0,0.0,,12.0,9.16,5.2,51.43333333333333,buffer,23:00,True
+tiktok,interactive,2026-12-14 20:08:00,Ich hätte gern einen Kaffee,141.0,3.0,0.0,0.0,,3.0,2.13,3.11,30.366666666666667,buffer,20:00,True
+tiktok,regular,2026-12-14 23:05:00,Der Bus kommt gleich,182.0,24.0,0.0,0.0,,24.0,13.19,7.93,27.416666666666668,buffer,23:00,True
+tiktok,interactive,2026-12-15 20:09:00,Ich brauche Hilfe,93.0,3.0,1.0,0.0,,4.0,4.3,3.46,6.35,buffer,20:00,False
+tiktok,regular,2026-12-15 23:05:00,Kann ich mit Karte zahlen,47.0,1.0,0.0,0.0,,1.0,2.13,4.67,3.4166666666666665,buffer,23:00,False
+youtube,regular,2026-12-11 20:00:00,Ich bin unterwegs,14.0,1.0,0.0,,,1.0,7.14,,113.28333333333333,zapier,20:00,True
+youtube,interactive,2026-12-11 22:30:00,Ich verstehe das nicht,46.0,0.0,0.0,,,0.0,0.0,,110.78333333333333,zapier,22:30,True
+youtube,regular,2026-12-12 20:00:00,Ich verstehe nicht,39.0,0.0,0.0,,,0.0,0.0,,89.28333333333333,zapier,20:00,True
+youtube,interactive,2026-12-12 22:30:00,Wo ist die Toilette,264.0,3.0,1.0,,,4.0,1.52,,86.78333333333333,zapier,22:30,True
+youtube,regular,2026-12-13 20:00:00,Ich brauche einen Termin,46.0,1.0,0.0,,,1.0,2.17,,65.28333333333333,zapier,20:00,True
+youtube,interactive,2026-12-13 22:30:00,Wie viel kostet das,32.0,0.0,0.0,,,0.0,0.0,,62.78333333333333,zapier,22:30,True
+youtube,regular,2026-12-14 20:00:00,Der Bus kommt gleich,19.0,0.0,0.0,,,0.0,0.0,,41.28333333333333,zapier,20:00,True
+youtube,regular,2026-12-15 20:00:00,Kann ich mit Karte zahlen,12.0,0.0,0.0,,,0.0,0.0,,17.283333333333335,zapier,20:00,False
