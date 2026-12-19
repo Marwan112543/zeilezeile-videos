@@ -1,0 +1,146 @@
+{
+ "summary": {
+  "facebook": {
+   "regular": {
+    "n": 6,
+    "views_med": 8529.5,
+    "views_mean": 10441,
+    "er_mean": 3.42,
+    "comments": 23,
+    "comments_per_post": 3.83,
+    "avgwatch": null
+   },
+   "interactive": {
+    "n": 5,
+    "views_med": 893,
+    "views_mean": 923,
+    "er_mean": 2.69,
+    "comments": 12,
+    "comments_per_post": 2.4,
+    "avgwatch": null
+   }
+  },
+  "instagram": {
+   "regular": {
+    "n": 6,
+    "views_med": 892.5,
+    "views_mean": 964,
+    "er_mean": 4.91,
+    "comments": 3,
+    "comments_per_post": 0.5,
+    "avgwatch": 9.54
+   },
+   "interactive": {
+    "n": 5,
+    "views_med": 704,
+    "views_mean": 838,
+    "er_mean": 3.13,
+    "comments": 13,
+    "comments_per_post": 2.6,
+    "avgwatch": 6.01
+   }
+  },
+  "tiktok": {
+   "regular": {
+    "n": 7,
+    "views_med": 138,
+    "views_mean": 222,
+    "er_mean": 8.55,
+    "comments": 1,
+    "comments_per_post": 0.14,
+    "avgwatch": 5.59
+   },
+   "interactive": {
+    "n": 7,
+    "views_med": 144,
+    "views_mean": 193,
+    "er_mean": 5.05,
+    "comments": 3,
+    "comments_per_post": 0.43,
+    "avgwatch": 3.59
+   }
+  },
+  "youtube": {
+   "regular": {
+    "n": 6,
+    "views_med": 34.0,
+    "views_mean": 33,
+    "er_mean": 2.61,
+    "comments": 0,
+    "comments_per_post": 0.0,
+    "avgwatch": null
+   },
+   "interactive": {
+    "n": 5,
+    "views_med": 96,
+    "views_mean": 134,
+    "er_mean": 0.51,
+    "comments": 1,
+    "comments_per_post": 0.2,
+    "avgwatch": null
+   }
+  }
+ },
+ "rank": [
+  [
+   6.33,
+   "Ich brauche einen Termin.",
+   "regular"
+  ],
+  [
+   3.93,
+   "Ich verstehe nicht.",
+   "regular"
+  ],
+  [
+   3.73,
+   "Wo finde ich den Bahnhof?",
+   "regular"
+  ],
+  [
+   2.16,
+   "Wie geht es dir?",
+   "interactive"
+  ],
+  [
+   2.12,
+   "Wo ist die Toilette?",
+   "interactive"
+  ],
+  [
+   1.32,
+   "Sprechen Sie Englisch?",
+   "interactive"
+  ],
+  [
+   1.09,
+   "Der Bus kommt gleich.",
+   "regular"
+  ],
+  [
+   1.02,
+   "Ich hätte gern einen Kaffee.",
+   "interactive"
+  ],
+  [
+   0.97,
+   "Wann fährt der nächste Bus?",
+   "regular"
+  ],
+  [
+   0.9,
+   "Kann ich mit Karte zahlen?",
+   "regular"
+  ],
+  [
+   0.82,
+   "Ich brauche Hilfe.",
+   "interactive"
+  ],
+  [
+   0.77,
+   "Wie viel kostet das?",
+   "interactive"
+  ]
+ ]
+}
