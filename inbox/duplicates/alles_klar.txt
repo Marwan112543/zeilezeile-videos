@@ -1,0 +1,6 @@
+Duplicate (checked 2026-12-23).
+
+Video: alles_klar.mp4 (interactive) — "Alles klar." / A: كل شيء واضح.
+The same sentence was already published: "Alles klar! 🇩🇪 — تمام، واضح!" on Instagram (2026-09-12) and Facebook (2026-12-04).
+Rule: a sentence that was published before (any type, any platform) is not scheduled again. Not scheduled on any platform, not uploaded to YouTube.
+The design check passed, so a different sentence with the same template is fine.
