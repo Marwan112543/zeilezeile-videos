@@ -1,0 +1,44 @@
+[
+ {
+  "date": "2026-12-23",
+  "group": "تعلم اللغة الألمانية من الصفر",
+  "topic": "أخطاء شائعة للمبتدئين وتصحيحها (العمر، البرد، möchte/einen، seit، sein في الماضي)",
+  "sentences": [
+   "Ich bin 30 Jahre alt.",
+   "Mir ist kalt.",
+   "Ich möchte einen Kaffee, bitte.",
+   "Ich wohne seit zwei Jahren hier.",
+   "Ich bin nach Hause gegangen."
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "group": "امتحانات اللغة الألمانية A1 A2 B1",
+  "topic": "رسالة امتحان B1/DTZ Schreiben: جمل جاهزة لكل جزء",
+  "sentences": [
+   "Sehr geehrte Damen und Herren,",
+   "ich schreibe Ihnen, weil ich eine Frage zu meinem Kurs habe.",
+   "Leider kann ich am Montag nicht kommen, weil ich krank bin.",
+   "Könnten Sie mir bitte einen neuen Termin geben?",
+   "Ich würde mich über eine schnelle Antwort freuen.",
+   "Mit freundlichen Grüßen"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "group": "سوريين عن جديد في المانيا",
+  "topic": "حوار حجز موعد عند الطبيب بالتلفون",
+  "sentences": [
+   "Praxis Dr. Weber, guten Tag.",
+   "Guten Tag, mein Name ist Ahmad Ali. Ich hätte gern einen Termin.",
+   "Was fehlt Ihnen denn?",
+   "Ich habe seit drei Tagen Fieber und Halsschmerzen.",
+   "Waren Sie schon einmal bei uns?",
+   "Nein, ich bin neu hier.",
+   "Dann bringen Sie bitte Ihre Versichertenkarte mit.",
+   "Können Sie heute um 15 Uhr kommen?",
+   "Ja, das passt. Vielen Dank!",
+   "Ich brauche auch eine Krankschreibung für meinen Arbeitgeber."
+  ]
+ }
+]
