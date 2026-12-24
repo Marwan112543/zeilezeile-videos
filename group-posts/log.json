@@ -40,5 +40,48 @@
    "Ja, das passt. Vielen Dank!",
    "Ich brauche auch eine Krankschreibung für meinen Arbeitgeber."
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "group": "تعلم اللغة الالمانية 🇩🇪Deutsch sprechen 🇩🇪 (خاصة)",
+  "topic": "قصة قصيرة مع ترجمة: مساء في سوق عيد الميلاد (Präteritum war/es gab + Perfekt)",
+  "sentences": [
+   "Am Samstag war ich mit meiner Freundin auf dem Weihnachtsmarkt.",
+   "Es war sehr kalt, aber überall gab es bunte Lichter.",
+   "Wir haben gebrannte Mandeln gekauft.",
+   "Meine Freundin hat einen Kinderpunsch getrunken, und ich habe einen heißen Tee genommen.",
+   "Am Ende sind wir mit der U-Bahn nach Hause gefahren."
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "group": "خدمات لاجئين في المانيا",
+  "topic": "سؤال وجواب: أسئلة موظف الجوب سنتر وكيف تجيب + Eingangsbestätigung",
+  "sentences": [
+   "Haben Sie einen Termin?",
+   "Ja, ich habe um 10 Uhr einen Termin bei Frau Schneider.",
+   "Haben Sie alle Unterlagen dabei?",
+   "Ja, hier sind mein Mietvertrag und meine Kontoauszüge.",
+   "Hat sich bei Ihnen etwas geändert?",
+   "Ja, ich habe einen Minijob gefunden.",
+   "Können Sie uns die Lohnabrechnung schicken?",
+   "Ja, ich schicke sie Ihnen bis Ende der Woche.",
+   "Haben Sie noch Fragen?",
+   "Ja, können Sie mir das bitte schriftlich geben?",
+   "Kann ich bitte eine Eingangsbestätigung bekommen?"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "group": "مغتربين في المانيا ( Deutschland ) (خاصة)",
+  "topic": "قائمة جمل: البريد والطرود (استلام، تفويض، الجار، طرد لم يصل، إرجاع)",
+  "sentences": [
+   "Ich habe eine Benachrichtigungskarte bekommen.",
+   "Ich möchte ein Paket abholen. Hier ist mein Ausweis.",
+   "Ich hole das Paket für meinen Mann ab. Hier ist die Vollmacht.",
+   "Haben Sie vielleicht ein Paket für mich angenommen?",
+   "Mein Paket ist nicht angekommen. Hier ist die Sendungsnummer.",
+   "Ich möchte dieses Paket zurückschicken."
+  ]
  }
 ]
