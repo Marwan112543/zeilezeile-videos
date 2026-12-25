@@ -1,0 +1,715 @@
+{
+ "generated": "2026-12-25T10:21:45+00:00",
+ "platforms": {
+  "facebook": {
+   "regular": {
+    "n": 9,
+    "views_med": 1922,
+    "views_mean": 7752,
+    "views_sum": 69765,
+    "er_mean": 3.42,
+    "comments": 26,
+    "comments_per_post": 2.89,
+    "avgwatch": null
+   },
+   "interactive": {
+    "n": 11,
+    "views_med": 865,
+    "views_mean": 808,
+    "views_sum": 8884,
+    "er_mean": 3.13,
+    "comments": 30,
+    "comments_per_post": 2.73,
+    "avgwatch": null
+   }
+  },
+  "instagram": {
+   "regular": {
+    "n": 9,
+    "views_med": 833,
+    "views_mean": 858,
+    "views_sum": 7726,
+    "er_mean": 4.14,
+    "comments": 3,
+    "comments_per_post": 0.33,
+    "avgwatch": 8.35
+   },
+   "interactive": {
+    "n": 12,
+    "views_med": 1034.5,
+    "views_mean": 1063,
+    "views_sum": 12759,
+    "er_mean": 2.63,
+    "comments": 31,
+    "comments_per_post": 2.58,
+    "avgwatch": 5.32
+   }
+  },
+  "tiktok": {
+   "regular": {
+    "n": 9,
+    "views_med": 151,
+    "views_mean": 152,
+    "views_sum": 1372,
+    "er_mean": 6.9,
+    "comments": 0,
+    "comments_per_post": 0.0,
+    "avgwatch": 4.34
+   },
+   "interactive": {
+    "n": 11,
+    "views_med": 144,
+    "views_mean": 144,
+    "views_sum": 1582,
+    "er_mean": 5.13,
+    "comments": 7,
+    "comments_per_post": 0.64,
+    "avgwatch": 3.12
+   }
+  },
+  "youtube": {
+   "regular": {
+    "n": 9,
+    "views_med": 29,
+    "views_mean": 25,
+    "views_sum": 227,
+    "er_mean": 0.94,
+    "comments": 0,
+    "comments_per_post": 0.0,
+    "avgwatch": null
+   },
+   "interactive": {
+    "n": 11,
+    "views_med": 6,
+    "views_mean": 81,
+    "views_sum": 890,
+    "er_mean": 0.42,
+    "comments": 1,
+    "comments_per_post": 0.09,
+    "avgwatch": null
+   }
+  }
+ },
+ "slots": {
+  "facebook": {
+   "15:00 regular": {
+    "n": 9,
+    "med": 1922
+   },
+   "23:30 interactive": {
+    "n": 11,
+    "med": 865
+   }
+  },
+  "instagram": {
+   "09:00 interactive": {
+    "n": 11,
+    "med": 1121
+   },
+   "18:00 regular": {
+    "n": 9,
+    "med": 833
+   },
+   "18:00 interactive": {
+    "n": 1,
+    "med": 472
+   }
+  },
+  "tiktok": {
+   "20:00 interactive": {
+    "n": 11,
+    "med": 144
+   },
+   "23:00 regular": {
+    "n": 9,
+    "med": 151
+   }
+  },
+  "youtube": {
+   "22:30 interactive": {
+    "n": 11,
+    "med": 6
+   },
+   "20:00 regular": {
+    "n": 9,
+    "med": 29
+   }
+  }
+ },
+ "trend_vs_prev": {
+  "facebook": {
+   "views_added_on_old_posts": 914,
+   "prev_mature_median": {
+    "regular": 1909,
+    "interactive": 855
+   },
+   "new_mature_posts_median": {
+    "regular": null,
+    "interactive": 445
+   },
+   "new_n": 1
+  },
+  "instagram": {
+   "views_added_on_old_posts": 692,
+   "prev_mature_median": {
+    "regular": 824,
+    "interactive": 839.5
+   },
+   "new_mature_posts_median": {
+    "regular": null,
+    "interactive": 1121
+   },
+   "new_n": 1
+  },
+  "tiktok": {
+   "views_added_on_old_posts": 191,
+   "prev_mature_median": {
+    "regular": 145.0,
+    "interactive": 144
+   },
+   "new_mature_posts_median": {
+    "regular": null,
+    "interactive": null
+   },
+   "new_n": 0
+  },
+  "youtube": {
+   "views_added_on_old_posts": 8,
+   "prev_mature_median": {
+    "regular": 29,
+    "interactive": 34
+   },
+   "new_mature_posts_median": {
+    "regular": null,
+    "interactive": 5
+   },
+   "new_n": 1
+  }
+ },
+ "period_trend": {},
+ "rank": [
+  [
+   11.85,
+   "Wo ist die Toilette?",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.14
+    ],
+    [
+     "instagram",
+     0.92
+    ],
+    [
+     "tiktok",
+     1.0
+    ],
+    [
+     "youtube",
+     44.33
+    ]
+   ]
+  ],
+  [
+   10.77,
+   "Wie geht es dir?",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.32
+    ],
+    [
+     "instagram",
+     0.51
+    ],
+    [
+     "tiktok",
+     1.06
+    ],
+    [
+     "youtube",
+     40.17
+    ]
+   ]
+  ],
+  [
+   10.62,
+   "Ich habe eine Frage.",
+   "interactive",
+   [
+    [
+     "facebook",
+     0.93
+    ],
+    [
+     "instagram",
+     0.58
+    ],
+    [
+     "tiktok",
+     0.96
+    ],
+    [
+     "youtube",
+     40.0
+    ]
+   ]
+  ],
+  [
+   4.82,
+   "Sprechen Sie Englisch?",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.0
+    ],
+    [
+     "instagram",
+     1.43
+    ],
+    [
+     "tiktok",
+     1.03
+    ],
+    [
+     "youtube",
+     15.83
+    ]
+   ]
+  ],
+  [
+   4.61,
+   "Ich brauche einen Termin.",
+   "regular",
+   [
+    [
+     "facebook",
+     14.28
+    ],
+    [
+     "instagram",
+     1.52
+    ],
+    [
+     "tiktok",
+     0.95
+    ],
+    [
+     "youtube",
+     1.69
+    ]
+   ]
+  ],
+  [
+   3.32,
+   "Wo finde ich den Bahnhof?",
+   "regular",
+   [
+    [
+     "facebook",
+     9.63
+    ],
+    [
+     "instagram",
+     1.17
+    ],
+    [
+     "tiktok",
+     0.87
+    ],
+    [
+     "youtube",
+     1.62
+    ]
+   ]
+  ],
+  [
+   3.02,
+   "Ich verstehe nicht.",
+   "regular",
+   [
+    [
+     "facebook",
+     7.98
+    ],
+    [
+     "instagram",
+     1.81
+    ],
+    [
+     "tiktok",
+     0.9
+    ],
+    [
+     "youtube",
+     1.38
+    ]
+   ]
+  ],
+  [
+   2.08,
+   "Wie viel kostet das?",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.08
+    ],
+    [
+     "instagram",
+     0.67
+    ],
+    [
+     "tiktok",
+     0.89
+    ],
+    [
+     "youtube",
+     5.67
+    ]
+   ]
+  ],
+  [
+   1.03,
+   "Der Bus kommt gleich.",
+   "regular",
+   [
+    [
+     "facebook",
+     1.11
+    ],
+    [
+     "instagram",
+     1.0
+    ],
+    [
+     "tiktok",
+     1.33
+    ],
+    [
+     "youtube",
+     0.69
+    ]
+   ]
+  ],
+  [
+   0.97,
+   "Ich habe Zeit.",
+   "interactive",
+   [
+    [
+     "facebook",
+     0.51
+    ],
+    [
+     "instagram",
+     1.42
+    ],
+    [
+     "tiktok",
+     0.96
+    ],
+    [
+     "youtube",
+     1.0
+    ]
+   ]
+  ],
+  [
+   0.96,
+   "Das ist gut.",
+   "interactive",
+   [
+    [
+     "instagram",
+     1.08
+    ],
+    [
+     "youtube",
+     0.83
+    ]
+   ]
+  ],
+  [
+   0.95,
+   "Kann ich mit Karte zahlen?",
+   "regular",
+   [
+    [
+     "facebook",
+     0.64
+    ],
+    [
+     "instagram",
+     1.15
+    ],
+    [
+     "tiktok",
+     1.02
+    ],
+    [
+     "youtube",
+     1.0
+    ]
+   ]
+  ],
+  [
+   0.92,
+   "Können Sie mir helfen?",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.01
+    ],
+    [
+     "instagram",
+     1.46
+    ],
+    [
+     "tiktok",
+     1.03
+    ],
+    [
+     "youtube",
+     0.17
+    ]
+   ]
+  ],
+  [
+   0.92,
+   "Ich brauche Hilfe.",
+   "interactive",
+   [
+    [
+     "facebook",
+     0.98
+    ],
+    [
+     "instagram",
+     0.73
+    ],
+    [
+     "tiktok",
+     1.06
+    ]
+   ]
+  ],
+  [
+   0.8,
+   "Ist dieser Platz noch frei?",
+   "regular",
+   [
+    [
+     "facebook",
+     0.41
+    ],
+    [
+     "instagram",
+     0.58
+    ],
+    [
+     "tiktok",
+     1.0
+    ],
+    [
+     "youtube",
+     1.21
+    ]
+   ]
+  ],
+  [
+   0.77,
+   "Ich komme später.",
+   "interactive",
+   [
+    [
+     "facebook",
+     0.35
+    ],
+    [
+     "instagram",
+     1.59
+    ],
+    [
+     "tiktok",
+     0.97
+    ],
+    [
+     "youtube",
+     0.17
+    ]
+   ]
+  ],
+  [
+   0.77,
+   "Ich hätte gern einen Kaffee.",
+   "interactive",
+   [
+    [
+     "facebook",
+     1.55
+    ],
+    [
+     "instagram",
+     0.46
+    ],
+    [
+     "tiktok",
+     1.06
+    ],
+    [
+     "youtube",
+     0.0
+    ]
+   ]
+  ],
+  [
+   0.76,
+   "Was machen Sie?",
+   "interactive",
+   [
+    [
+     "facebook",
+     0.38
+    ],
+    [
+     "instagram",
+     1.49
+    ],
+    [
+     "tiktok",
+     0.99
+    ],
+    [
+     "youtube",
+     0.17
+    ]
+   ]
+  ],
+  [
+   0.7,
+   "Wann fährt der nächste Bus?",
+   "regular",
+   [
+    [
+     "facebook",
+     1.0
+    ],
+    [
+     "instagram",
+     0.75
+    ],
+    [
+     "tiktok",
+     0.92
+    ],
+    [
+     "youtube",
+     0.14
+    ]
+   ]
+  ],
+  [
+   0.6,
+   "Wo ist der nächste Geldautomat?",
+   "regular",
+   [
+    [
+     "facebook",
+     0.76
+    ],
+    [
+     "instagram",
+     0.53
+    ],
+    [
+     "tiktok",
+     1.03
+    ],
+    [
+     "youtube",
+     0.07
+    ]
+   ]
+  ],
+  [
+   0.59,
+   "Wo kann ich hier aussteigen?",
+   "regular",
+   [
+    [
+     "facebook",
+     0.5
+    ],
+    [
+     "instagram",
+     0.77
+    ],
+    [
+     "tiktok",
+     1.06
+    ],
+    [
+     "youtube",
+     0.03
+    ]
+   ]
+  ]
+ ],
+ "new_posts_since_prev": [
+  [
+   "facebook",
+   "12-22 23:30",
+   "interactive",
+   "Ich habe Zeit.",
+   445,
+   2
+  ],
+  [
+   "instagram",
+   "12-23 09:00",
+   "interactive",
+   "Das ist gut.",
+   1121,
+   1
+  ],
+  [
+   "youtube",
+   "12-23 22:30",
+   "interactive",
+   "Das ist gut.",
+   5,
+   0
+  ]
+ ],
+ "schedule_check": {
+  "errors": 0,
+  "missing_sent": [
+   "regular missing on FB/IG/TikTok: 12-20, 12-22, 12-23",
+   "IG 12-20 18:00 slot posted repeat interactive 'Ich hätte gern einen Kaffee' (repeat of 12-14)",
+   "YouTube regular missing: 12-22, 12-23, 12-24; YT 12-21 posted extra repeat 'Ich hätte gern einen Kaffee' (0 views)",
+   "YouTube: 'Gute Nacht.' and 'Bis morgen.' uploaded 12-22 as private"
+  ],
+  "upcoming_gaps": [
+   "no interactive scheduled 12-27..12-30 on FB/IG/TikTok",
+   "nothing scheduled after 12-30 on any Buffer channel",
+   "YouTube upcoming queue not visible via API (Zapier)"
+  ],
+  "near_duplicates_upcoming": "none (max similarity 0.67)"
+ },
+ "notes": [
+  "TikTok metrics last refreshed 12-24 14:40 UTC; 12-24 posts not yet measured",
+  "FB 12-24 posts measured <3h after publish",
+  "YouTube shorts collapsed since 12-19: 0-6 views vs 20-266 before"
+ ],
+ "recommendations": [
+  "Fill interactive videos 12-27..12-30 and queue beyond 12-30",
+  "TikTok interactive 20:00 -> 21:00 (audience active 21-01)",
+  "Investigate YouTube shorts collapse in YouTube Studio (since 12-19)",
+  "FB: keep regular 15:00 practical-bureaucracy sentences; interactive views fell to ~300-450"
+ ]
+}
