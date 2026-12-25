@@ -1,129 +1,172 @@
 [
- {
-  "date": "2026-12-23",
-  "group": "تعلم اللغة الألمانية من الصفر",
-  "topic": "أخطاء شائعة للمبتدئين وتصحيحها (العمر، البرد، möchte/einen، seit، sein في الماضي)",
-  "sentences": [
-   "Ich bin 30 Jahre alt.",
-   "Mir ist kalt.",
-   "Ich möchte einen Kaffee, bitte.",
-   "Ich wohne seit zwei Jahren hier.",
-   "Ich bin nach Hause gegangen."
-  ]
- },
- {
-  "date": "2026-12-23",
-  "group": "امتحانات اللغة الألمانية A1 A2 B1",
-  "topic": "رسالة امتحان B1/DTZ Schreiben: جمل جاهزة لكل جزء",
-  "sentences": [
-   "Sehr geehrte Damen und Herren,",
-   "ich schreibe Ihnen, weil ich eine Frage zu meinem Kurs habe.",
-   "Leider kann ich am Montag nicht kommen, weil ich krank bin.",
-   "Könnten Sie mir bitte einen neuen Termin geben?",
-   "Ich würde mich über eine schnelle Antwort freuen.",
-   "Mit freundlichen Grüßen"
-  ]
- },
- {
-  "date": "2026-12-23",
-  "group": "سوريين عن جديد في المانيا",
-  "topic": "حوار حجز موعد عند الطبيب بالتلفون",
-  "sentences": [
-   "Praxis Dr. Weber, guten Tag.",
-   "Guten Tag, mein Name ist Ahmad Ali. Ich hätte gern einen Termin.",
-   "Was fehlt Ihnen denn?",
-   "Ich habe seit drei Tagen Fieber und Halsschmerzen.",
-   "Waren Sie schon einmal bei uns?",
-   "Nein, ich bin neu hier.",
-   "Dann bringen Sie bitte Ihre Versichertenkarte mit.",
-   "Können Sie heute um 15 Uhr kommen?",
-   "Ja, das passt. Vielen Dank!",
-   "Ich brauche auch eine Krankschreibung für meinen Arbeitgeber."
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "تعلم اللغة الالمانية 🇩🇪Deutsch sprechen 🇩🇪 (خاصة)",
-  "topic": "قصة قصيرة مع ترجمة: مساء في سوق عيد الميلاد (Präteritum war/es gab + Perfekt)",
-  "sentences": [
-   "Am Samstag war ich mit meiner Freundin auf dem Weihnachtsmarkt.",
-   "Es war sehr kalt, aber überall gab es bunte Lichter.",
-   "Wir haben gebrannte Mandeln gekauft.",
-   "Meine Freundin hat einen Kinderpunsch getrunken, und ich habe einen heißen Tee genommen.",
-   "Am Ende sind wir mit der U-Bahn nach Hause gefahren."
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "خدمات لاجئين في المانيا",
-  "topic": "سؤال وجواب: أسئلة موظف الجوب سنتر وكيف تجيب + Eingangsbestätigung",
-  "sentences": [
-   "Haben Sie einen Termin?",
-   "Ja, ich habe um 10 Uhr einen Termin bei Frau Schneider.",
-   "Haben Sie alle Unterlagen dabei?",
-   "Ja, hier sind mein Mietvertrag und meine Kontoauszüge.",
-   "Hat sich bei Ihnen etwas geändert?",
-   "Ja, ich habe einen Minijob gefunden.",
-   "Können Sie uns die Lohnabrechnung schicken?",
-   "Ja, ich schicke sie Ihnen bis Ende der Woche.",
-   "Haben Sie noch Fragen?",
-   "Ja, können Sie mir das bitte schriftlich geben?",
-   "Kann ich bitte eine Eingangsbestätigung bekommen?"
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "مغتربين في المانيا ( Deutschland ) (خاصة)",
-  "topic": "قائمة جمل: البريد والطرود (استلام، تفويض، الجار، طرد لم يصل، إرجاع)",
-  "sentences": [
-   "Ich habe eine Benachrichtigungskarte bekommen.",
-   "Ich möchte ein Paket abholen. Hier ist mein Ausweis.",
-   "Ich hole das Paket für meinen Mann ab. Hier ist die Vollmacht.",
-   "Haben Sie vielleicht ein Paket für mich angenommen?",
-   "Mein Paket ist nicht angekommen. Hier ist die Sendungsnummer.",
-   "Ich möchte dieses Paket zurückschicken."
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "نماذج ومؤكد امتحانات A2-B1-B2-C1 B1DTZ",
-  "topic": "DTZ Sprechen Teil 3 (gemeinsam etwas planen): قائمة جمل للاقتراح والموافقة والرفض والتلخيص",
-  "sentences": [
-   "Ich schlage vor, dass wir uns am Samstag treffen.",
-   "Wie wäre es, wenn wir zusammen einen Kuchen backen?",
-   "Das ist eine gute Idee, das machen wir so.",
-   "Am Samstag kann ich leider nicht. Geht es auch am Sonntag?",
-   "Was meinst du? Wer kauft die Getränke?",
-   "Also, wir treffen uns am Sonntag um 15 Uhr, und ich bringe den Kuchen mit."
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "فرصة لعمل في المانيا",
-  "topic": "حوار قصير: أسئلة مقابلة العمل (Vorstellungsgespräch) وأجوبتها + سؤالك في النهاية",
-  "sentences": [
-   "Erzählen Sie bitte etwas über sich.",
-   "Ich heiße Omar, ich komme aus Syrien und habe fünf Jahre als Elektriker gearbeitet.",
-   "Warum möchten Sie bei uns arbeiten?",
-   "Ihre Firma hat einen guten Ruf, und ich möchte mich hier weiterentwickeln.",
-   "Was sind Ihre Stärken?",
-   "Ich bin zuverlässig, pünktlich und arbeite gern im Team.",
-   "Ab wann können Sie anfangen?",
-   "Ich kann ab dem ersten Februar anfangen.",
-   "Wie sieht ein normaler Arbeitstag bei Ihnen aus?"
-  ]
- },
- {
-  "date": "2026-12-24",
-  "group": "Life and Study in Germany - الحياة والدراسة في ألمانيا (خاصة)",
-  "topic": "أخطاء شائعة وتصحيحها في ألمانية الجامعة (studieren، an der Uni، beginnen، Frage an، nicht) + einschreiben",
-  "sentences": [
-   "Ich studiere Informatik.",
-   "Ich bin Student an der Universität.",
-   "Wann beginnt die Vorlesung?",
-   "Ich habe eine Frage an meinen Professor.",
-   "Ich habe die Prüfung leider nicht bestanden.",
-   "Ich möchte mich zum Wintersemester einschreiben."
-  ]
- }
+  {
+    "date": "2026-12-23",
+    "group": "تعلم اللغة الألمانية من الصفر",
+    "topic": "أخطاء شائعة للمبتدئين وتصحيحها (العمر، البرد، möchte/einen، seit، sein في الماضي)",
+    "sentences": [
+      "Ich bin 30 Jahre alt.",
+      "Mir ist kalt.",
+      "Ich möchte einen Kaffee, bitte.",
+      "Ich wohne seit zwei Jahren hier.",
+      "Ich bin nach Hause gegangen."
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "group": "امتحانات اللغة الألمانية A1 A2 B1",
+    "topic": "رسالة امتحان B1/DTZ Schreiben: جمل جاهزة لكل جزء",
+    "sentences": [
+      "Sehr geehrte Damen und Herren,",
+      "ich schreibe Ihnen, weil ich eine Frage zu meinem Kurs habe.",
+      "Leider kann ich am Montag nicht kommen, weil ich krank bin.",
+      "Könnten Sie mir bitte einen neuen Termin geben?",
+      "Ich würde mich über eine schnelle Antwort freuen.",
+      "Mit freundlichen Grüßen"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "group": "سوريين عن جديد في المانيا",
+    "topic": "حوار حجز موعد عند الطبيب بالتلفون",
+    "sentences": [
+      "Praxis Dr. Weber, guten Tag.",
+      "Guten Tag, mein Name ist Ahmad Ali. Ich hätte gern einen Termin.",
+      "Was fehlt Ihnen denn?",
+      "Ich habe seit drei Tagen Fieber und Halsschmerzen.",
+      "Waren Sie schon einmal bei uns?",
+      "Nein, ich bin neu hier.",
+      "Dann bringen Sie bitte Ihre Versichertenkarte mit.",
+      "Können Sie heute um 15 Uhr kommen?",
+      "Ja, das passt. Vielen Dank!",
+      "Ich brauche auch eine Krankschreibung für meinen Arbeitgeber."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "تعلم اللغة الالمانية 🇩🇪Deutsch sprechen 🇩🇪 (خاصة)",
+    "topic": "قصة قصيرة مع ترجمة: مساء في سوق عيد الميلاد (Präteritum war/es gab + Perfekt)",
+    "sentences": [
+      "Am Samstag war ich mit meiner Freundin auf dem Weihnachtsmarkt.",
+      "Es war sehr kalt, aber überall gab es bunte Lichter.",
+      "Wir haben gebrannte Mandeln gekauft.",
+      "Meine Freundin hat einen Kinderpunsch getrunken, und ich habe einen heißen Tee genommen.",
+      "Am Ende sind wir mit der U-Bahn nach Hause gefahren."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "خدمات لاجئين في المانيا",
+    "topic": "سؤال وجواب: أسئلة موظف الجوب سنتر وكيف تجيب + Eingangsbestätigung",
+    "sentences": [
+      "Haben Sie einen Termin?",
+      "Ja, ich habe um 10 Uhr einen Termin bei Frau Schneider.",
+      "Haben Sie alle Unterlagen dabei?",
+      "Ja, hier sind mein Mietvertrag und meine Kontoauszüge.",
+      "Hat sich bei Ihnen etwas geändert?",
+      "Ja, ich habe einen Minijob gefunden.",
+      "Können Sie uns die Lohnabrechnung schicken?",
+      "Ja, ich schicke sie Ihnen bis Ende der Woche.",
+      "Haben Sie noch Fragen?",
+      "Ja, können Sie mir das bitte schriftlich geben?",
+      "Kann ich bitte eine Eingangsbestätigung bekommen?"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "مغتربين في المانيا ( Deutschland ) (خاصة)",
+    "topic": "قائمة جمل: البريد والطرود (استلام، تفويض، الجار، طرد لم يصل، إرجاع)",
+    "sentences": [
+      "Ich habe eine Benachrichtigungskarte bekommen.",
+      "Ich möchte ein Paket abholen. Hier ist mein Ausweis.",
+      "Ich hole das Paket für meinen Mann ab. Hier ist die Vollmacht.",
+      "Haben Sie vielleicht ein Paket für mich angenommen?",
+      "Mein Paket ist nicht angekommen. Hier ist die Sendungsnummer.",
+      "Ich möchte dieses Paket zurückschicken."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "نماذج ومؤكد امتحانات A2-B1-B2-C1 B1DTZ",
+    "topic": "DTZ Sprechen Teil 3 (gemeinsam etwas planen): قائمة جمل للاقتراح والموافقة والرفض والتلخيص",
+    "sentences": [
+      "Ich schlage vor, dass wir uns am Samstag treffen.",
+      "Wie wäre es, wenn wir zusammen einen Kuchen backen?",
+      "Das ist eine gute Idee, das machen wir so.",
+      "Am Samstag kann ich leider nicht. Geht es auch am Sonntag?",
+      "Was meinst du? Wer kauft die Getränke?",
+      "Also, wir treffen uns am Sonntag um 15 Uhr, und ich bringe den Kuchen mit."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "فرصة لعمل في المانيا",
+    "topic": "حوار قصير: أسئلة مقابلة العمل (Vorstellungsgespräch) وأجوبتها + سؤالك في النهاية",
+    "sentences": [
+      "Erzählen Sie bitte etwas über sich.",
+      "Ich heiße Omar, ich komme aus Syrien und habe fünf Jahre als Elektriker gearbeitet.",
+      "Warum möchten Sie bei uns arbeiten?",
+      "Ihre Firma hat einen guten Ruf, und ich möchte mich hier weiterentwickeln.",
+      "Was sind Ihre Stärken?",
+      "Ich bin zuverlässig, pünktlich und arbeite gern im Team.",
+      "Ab wann können Sie anfangen?",
+      "Ich kann ab dem ersten Februar anfangen.",
+      "Wie sieht ein normaler Arbeitstag bei Ihnen aus?"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "group": "Life and Study in Germany - الحياة والدراسة في ألمانيا (خاصة)",
+    "topic": "أخطاء شائعة وتصحيحها في ألمانية الجامعة (studieren، an der Uni، beginnen، Frage an، nicht) + einschreiben",
+    "sentences": [
+      "Ich studiere Informatik.",
+      "Ich bin Student an der Universität.",
+      "Wann beginnt die Vorlesung?",
+      "Ich habe eine Frage an meinen Professor.",
+      "Ich habe die Prüfung leider nicht bestanden.",
+      "Ich möchte mich zum Wintersemester einschreiben."
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "group": "تعلم اللغة الألمانية مع ضياء",
+    "topic": "قاعدة مقارنة: weil / denn / deshalb وترتيب الفعل + خطأ شائع + تمرين في التعليقات",
+    "sentences": [
+      "Ich lerne jeden Tag Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "Ich lerne jeden Tag Deutsch, denn ich möchte in Deutschland arbeiten.",
+      "Ich möchte in Deutschland arbeiten, deshalb lerne ich jeden Tag Deutsch.",
+      "Es regnet, deshalb nehme ich einen Regenschirm mit.",
+      "Ich gehe früh ins Bett, weil ich morgen früh aufstehen muss."
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "group": "نماذج وتوقعات B1.B2",
+    "topic": "Goethe B1 Sprechen Teil 2: قالب العرض (Präsentation) في 5 خطوات – موضوع Homeoffice",
+    "sentences": [
+      "Ich möchte Ihnen heute das Thema „Homeoffice“ vorstellen.",
+      "Ich habe damit persönlich gute Erfahrungen gemacht.",
+      "In meinem Heimatland ist das noch nicht so verbreitet.",
+      "Ein Vorteil ist, dass man viel Zeit spart.",
+      "Ein Nachteil ist, dass man weniger Kontakt zu Kollegen hat.",
+      "Meiner Meinung nach ist eine Mischung aus Büro und Homeoffice am besten.",
+      "Damit bin ich am Ende meiner Präsentation. Vielen Dank für Ihre Aufmerksamkeit!"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "group": "المصريين في المانيا Ägypter in Deutschland",
+    "topic": "حوار قصير: معاينة شقة (Wohnungsbesichtigung) – Warmmiete/Kaltmiete، Kaution، الأوراق",
+    "sentences": [
+      "Guten Tag! Sie sind wegen der Wohnung hier, oder?",
+      "Ja, genau. Wie hoch ist die Warmmiete?",
+      "Die Warmmiete beträgt 780 Euro im Monat.",
+      "Und wie hoch ist die Kaution?",
+      "Drei Kaltmieten.",
+      "Ab wann ist die Wohnung frei?",
+      "Ab dem ersten März.",
+      "Welche Unterlagen brauchen Sie von mir?",
+      "Eine Schufa-Auskunft und die letzten drei Gehaltsabrechnungen.",
+      "Kein Problem. Die Wohnung gefällt mir sehr gut."
+    ]
+  }
 ]
