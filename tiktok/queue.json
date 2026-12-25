@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-25",
+  "time": "20:00",
+  "type": "interactive",
+  "file": "buffer/2026-12-25/bis_morgen.mp4",
+  "sentence": "Bis morgen.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-25/wo_kann_ich_ein_ticket_kaufen.mp4",
+  "sentence": "Wo kann ich ein Ticket kaufen?",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "20:00",
+  "type": "interactive",
+  "file": "buffer/2026-12-26/gute_nacht.mp4",
+  "sentence": "Gute Nacht.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-26/ich_suche_eine_wohnung.mp4",
+  "sentence": "Ich suche eine Wohnung.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-27",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-27/die_rechnung_bitte.mp4",
+  "sentence": "Die Rechnung, bitte.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-28/wie_komme_ich_zum_rathaus.mp4",
+  "sentence": "Wie komme ich zum Rathaus?",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-29/die_heizung_ist_kaputt.mp4",
+  "sentence": "Die Heizung ist kaputt.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "23:00",
+  "type": "regular",
+  "file": "buffer/2026-12-30/ich_moechte_diesen_brief_verschicken.mp4",
+  "sentence": "Ich möchte diesen Brief verschicken.",
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
+ }
+]
