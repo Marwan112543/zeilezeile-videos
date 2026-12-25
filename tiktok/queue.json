@@ -42,7 +42,8 @@
   "file": "buffer/2026-12-27/gern_geschehen.mp4",
   "sentence": "Gern geschehen.",
   "caption": "🇩🇪 Gern geschehen. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-  "status": "pending"
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
  },
  {
   "date": "2026-12-27",
@@ -87,6 +88,7 @@
   "file": "buffer/2026-12-31/ich_muss_heute_frueh_aufstehen.mp4",
   "sentence": "Ich muss heute früh aufstehen.",
   "caption": "🇩🇪 Ich muss heute früh aufstehen. — يجب أن أستيقظ مبكرًا اليوم. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-  "status": "pending"
+  "status": "scheduled",
+  "scheduled_at": "2026-12-25"
  }
 ]
