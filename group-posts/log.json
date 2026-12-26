@@ -168,5 +168,63 @@
       "Eine Schufa-Auskunft und die letzten drei Gehaltsabrechnungen.",
       "Kein Problem. Die Wohnung gefällt mir sehr gut."
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "group": "فرصة عمل في ألمانيا",
+    "type": "عمل",
+    "file": "2026-12-26-1",
+    "topic": "قائمة جمل مرقمة: أول يوم في الشغل (التعريف بالنفس، Ansprechpartner، einstempeln، الاستراحة) + duzen/siezen",
+    "sentences": [
+      "Guten Morgen, ich bin neu hier und fange heute an.",
+      "Mein Name ist Samir, ich arbeite ab heute im Lager.",
+      "Wer ist mein Ansprechpartner, wenn ich eine Frage habe?",
+      "Können Sie mir bitte zeigen, wie das funktioniert?",
+      "Entschuldigung, können Sie das bitte noch einmal langsam erklären?",
+      "Wo muss ich mich morgens einstempeln?",
+      "Wann ist die Mittagspause?",
+      "Wir können uns gern duzen.",
+      "Duzen wir uns hier oder siezen wir uns?"
+    ],
+    "status": "ready"
+  },
+  {
+    "date": "2026-12-26",
+    "group": "الجالية المغربية في المانيا",
+    "type": "جالية",
+    "file": "2026-12-26-2",
+    "topic": "حوار قصير في البنك: فتح Girokonto (الأوراق، الرسوم، البطاقة، Online-Banking) + IBAN و Basiskonto",
+    "sentences": [
+      "Guten Tag, ich möchte ein Girokonto eröffnen.",
+      "Gern. Haben Sie Ihren Ausweis und Ihre Meldebescheinigung dabei?",
+      "Ja, hier bitte. Was kostet das Konto im Monat?",
+      "Das Konto kostet fünf Euro im Monat.",
+      "Bekomme ich auch eine Bankkarte?",
+      "Ja, die Karte und die PIN kommen in ein paar Tagen per Post.",
+      "Kann ich auch Online-Banking nutzen?",
+      "Natürlich. Unterschreiben Sie bitte hier.",
+      "Wie lautet meine IBAN?",
+      "Kann ich ein Basiskonto eröffnen?"
+    ],
+    "status": "ready"
+  },
+  {
+    "date": "2026-12-26",
+    "group": "منحة الدراسة في المانيا",
+    "type": "دراسة",
+    "file": "2026-12-26-3",
+    "topic": "قالب إيميل للـ International Office: سؤال عن التقديم للماستر و uni-assist والموعد النهائي والمنح",
+    "sentences": [
+      "Betreff: Frage zur Bewerbung für den Master Informatik",
+      "Sehr geehrtes Team des International Office,",
+      "mein Name ist Lina Haddad, und ich möchte mich für den Master Informatik zum Wintersemester bewerben.",
+      "Ich habe einen Bachelorabschluss in Informatik und ein B2-Sprachzertifikat.",
+      "Muss ich meine Unterlagen über uni-assist schicken?",
+      "Wann endet die Bewerbungsfrist?",
+      "Gibt es an Ihrer Universität Stipendien für internationale Studierende?",
+      "Vielen Dank im Voraus für Ihre Hilfe.",
+      "Freundliche Grüße"
+    ],
+    "status": "ready"
   }
 ]
