@@ -98,7 +98,8 @@
     "file": "buffer/2026-12-28/keine_sorge.mp4",
     "sentence": "Keine Sorge.",
     "caption": "🇩🇪 Keine Sorge. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-26"
   },
   {
     "date": "2027-01-01",
@@ -107,6 +108,7 @@
     "file": "buffer/2027-01-01/ich_habe_meinen_schluessel_vergessen.mp4",
     "sentence": "Ich habe meinen Schlüssel vergessen.",
     "caption": "🇩🇪 Ich habe meinen Schlüssel vergessen. — لقد نسيت مفتاحي. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-26"
   }
 ]
