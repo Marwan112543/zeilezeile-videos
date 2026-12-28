@@ -118,7 +118,8 @@
     "file": "buffer/2027-01-02/ich_koche_heute_abend_nudeln.mp4",
     "sentence": "Ich koche heute Abend Nudeln.",
     "caption": "🇩🇪 Ich koche heute Abend Nudeln. — سأطبخ المعكرونة هذا المساء. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-28"
   },
   {
     "date": "2026-12-29",
@@ -127,6 +128,7 @@
     "file": "buffer/2026-12-29/gleichfalls.mp4",
     "sentence": "Gleichfalls.",
     "caption": "🇩🇪 Gleichfalls. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-28"
   }
 ]
