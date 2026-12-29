@@ -1,0 +1,1008 @@
+{
+ "total": 497.76,
+ "scenes": [
+  {
+   "kind": "hook",
+   "start": 0.0,
+   "items": [
+    {
+     "t": 0.4,
+     "d": 6.626,
+     "text": "هل طفلك في الروضة في ألمانيا وتخاف من اجتماع أولياء الأمور؟",
+     "voice": "AR"
+    },
+    {
+     "t": 7.526,
+     "d": 11.624,
+     "text": "في هذا الفيديو ستتعلّم محادثة كاملة بالألمانية في اجتماع الروضة، خطوة بخطوة، مع الترجمة.",
+     "voice": "AR"
+    },
+    {
+     "t": 19.65,
+     "d": 8.04,
+     "text": "ستعرف كيف تسأل عن طفلك، وكيف تبلّغ عن مرضه، وكيف توقّع الإذن.",
+     "voice": "AR"
+    },
+    {
+     "t": 28.19,
+     "d": 5.623,
+     "text": "وفي النهاية ستعرف ماذا تقول بثقة أمام المربّية.",
+     "voice": "AR"
+    }
+   ],
+   "end": 34.313
+  },
+  {
+   "kind": "chapter",
+   "start": 34.313,
+   "n": 1,
+   "title": "المحادثة كاملة",
+   "sub": "Das ganze Gespräch",
+   "items": [
+    {
+     "t": 34.313,
+     "d": 7.265,
+     "text": "أولًا: المحادثة كاملة بسرعة عادية. استمع وانظر إلى الترجمة.",
+     "voice": "AR"
+    }
+   ],
+   "end": 42.378
+  },
+  {
+   "kind": "dialogue",
+   "start": 42.378,
+   "items": [
+    {
+     "t": 42.378,
+     "d": 3.122,
+     "text": "Guten Abend und herzlich willkommen zum Elternabend.",
+     "voice": "B",
+     "ar": "مساء الخير وأهلًا بكم في اجتماع أولياء الأمور.",
+     "sp": "B",
+     "i": 0
+    },
+    {
+     "t": 46.1,
+     "d": 3.642,
+     "text": "Guten Abend. Ich bin Samir, der Vater von Lina aus der Sonnengruppe.",
+     "voice": "A",
+     "ar": "مساء الخير. أنا سمير، والد لينا من مجموعة الشمس.",
+     "sp": "A",
+     "i": 1
+    },
+    {
+     "t": 50.343,
+     "d": 3.125,
+     "text": "Schön, dass Sie da sind. Lina ist ein fröhliches Kind.",
+     "voice": "B",
+     "ar": "سعيدة بحضورك. لينا طفلة مرحة.",
+     "sp": "B",
+     "i": 2
+    },
+    {
+     "t": 54.067,
+     "d": 2.383,
+     "text": "Das freut mich. Wie kommt sie in der Gruppe zurecht?",
+     "voice": "A",
+     "ar": "هذا يسعدني. كيف تتأقلم في المجموعة؟",
+     "sp": "A",
+     "i": 3
+    },
+    {
+     "t": 57.05,
+     "d": 3.452,
+     "text": "Sehr gut. Sie spielt gern mit den anderen Kindern und singt viel.",
+     "voice": "B",
+     "ar": "جيدًا جدًا. تحب اللعب مع الأطفال الآخرين وتغني كثيرًا.",
+     "sp": "B",
+     "i": 4
+    },
+    {
+     "t": 61.102,
+     "d": 3.534,
+     "text": "Und wie ist es mit dem Essen? Sie isst zu Hause kein Schweinefleisch.",
+     "voice": "A",
+     "ar": "وماذا عن الأكل؟ هي لا تأكل لحم الخنزير في البيت.",
+     "sp": "A",
+     "i": 5
+    },
+    {
+     "t": 65.237,
+     "d": 5.708,
+     "text": "Das ist kein Problem. Wir haben immer ein Gericht ohne Schweinefleisch. Bitte sagen Sie es auch der Leiterin.",
+     "voice": "B",
+     "ar": "لا مشكلة. عندنا دائمًا وجبة بدون لحم الخنزير. من فضلك أخبر مديرة الروضة بذلك أيضًا.",
+     "sp": "B",
+     "i": 6
+    },
+    {
+     "t": 71.545,
+     "d": 2.474,
+     "text": "Mache ich. Was muss Lina jeden Tag mitbringen?",
+     "voice": "A",
+     "ar": "سأفعل. ماذا يجب أن تحضر لينا كل يوم؟",
+     "sp": "A",
+     "i": 7
+    },
+    {
+     "t": 74.618,
+     "d": 3.291,
+     "text": "Bitte geben Sie ihr Hausschuhe, Wechselkleidung und eine Trinkflasche mit.",
+     "voice": "B",
+     "ar": "من فضلك أعطها نعالًا للبيت وملابس بديلة وزجاجة ماء.",
+     "sp": "B",
+     "i": 8
+    },
+    {
+     "t": 78.51,
+     "d": 1.611,
+     "text": "Und was ist, wenn sie krank wird?",
+     "voice": "A",
+     "ar": "وماذا لو مرضت؟",
+     "sp": "A",
+     "i": 9
+    },
+    {
+     "t": 80.721,
+     "d": 3.866,
+     "text": "Dann rufen Sie uns bitte bis acht Uhr an und melden Sie Lina krank.",
+     "voice": "B",
+     "ar": "عندها اتصل بنا حتى الساعة الثامنة وأبلغ عن مرض لينا.",
+     "sp": "B",
+     "i": 10
+    },
+    {
+     "t": 85.187,
+     "d": 2.605,
+     "text": "Verstanden. Ab wann darf sie wieder in die Kita kommen?",
+     "voice": "A",
+     "ar": "فهمت. متى يُسمح لها بالعودة إلى الروضة؟",
+     "sp": "A",
+     "i": 11
+    },
+    {
+     "t": 88.392,
+     "d": 5.039,
+     "text": "Wenn sie einen Tag lang kein Fieber hat. Bei manchen Krankheiten brauchen wir ein Attest.",
+     "voice": "B",
+     "ar": "عندما لا تكون عندها حمّى ليوم كامل. في بعض الأمراض نحتاج إلى شهادة طبية.",
+     "sp": "B",
+     "i": 12
+    },
+    {
+     "t": 94.031,
+     "d": 2.696,
+     "text": "Gut. Gibt es bald ein Fest oder einen Ausflug?",
+     "voice": "A",
+     "ar": "جيد. هل سيكون هناك احتفال أو رحلة قريبًا؟",
+     "sp": "A",
+     "i": 13
+    },
+    {
+     "t": 97.328,
+     "d": 5.201,
+     "text": "Ja, im Frühling machen wir einen Ausflug zum Bauernhof. Dafür brauchen wir eine Einverständniserklärung.",
+     "voice": "B",
+     "ar": "نعم، في الربيع سنقوم برحلة إلى المزرعة. لذلك نحتاج إلى إذن مكتوب.",
+     "sp": "B",
+     "i": 14
+    },
+    {
+     "t": 103.129,
+     "d": 1.871,
+     "text": "Kann ich die Erklärung gleich unterschreiben?",
+     "voice": "A",
+     "ar": "هل أستطيع توقيع الإذن الآن؟",
+     "sp": "A",
+     "i": 15
+    },
+    {
+     "t": 105.599,
+     "d": 5.209,
+     "text": "Ja, gern. Das Formular liegt auf dem Tisch. Und wir suchen noch zwei Eltern für den Elternbeirat.",
+     "voice": "B",
+     "ar": "نعم، بكل سرور. الاستمارة على الطاولة. ونبحث أيضًا عن وليَّي أمر لمجلس أولياء الأمور.",
+     "sp": "B",
+     "i": 16
+    },
+    {
+     "t": 111.408,
+     "d": 3.025,
+     "text": "Ich habe leider wenig Zeit, aber ich kann beim Fest helfen.",
+     "voice": "A",
+     "ar": "للأسف وقتي ضيق، لكن أستطيع المساعدة في الحفل.",
+     "sp": "A",
+     "i": 17
+    },
+    {
+     "t": 115.033,
+     "d": 3.989,
+     "text": "Das ist super. Vielen Dank! Hier ist die Liste, bitte tragen Sie sich ein.",
+     "voice": "B",
+     "ar": "رائع. شكرًا جزيلًا! هذه القائمة، من فضلك سجّل اسمك.",
+     "sp": "B",
+     "i": 18
+    },
+    {
+     "t": 119.622,
+     "d": 2.354,
+     "text": "Gern. Wann ist der nächste Elternabend?",
+     "voice": "A",
+     "ar": "بكل سرور. متى سيكون اجتماع أولياء الأمور القادم؟",
+     "sp": "A",
+     "i": 19
+    },
+    {
+     "t": 122.576,
+     "d": 4.751,
+     "text": "Im Herbst. Sie bekommen rechtzeitig eine Einladung. Einen schönen Abend noch!",
+     "voice": "B",
+     "ar": "في الخريف. ستصلك دعوة في الوقت المناسب. أتمنى لك أمسية جميلة!",
+     "sp": "B",
+     "i": 20
+    },
+    {
+     "t": 127.926,
+     "d": 2.136,
+     "text": "Danke, Ihnen auch. Auf Wiedersehen!",
+     "voice": "A",
+     "ar": "شكرًا، وأنت أيضًا. إلى اللقاء!",
+     "sp": "A",
+     "i": 21
+    }
+   ],
+   "end": 130.663
+  },
+  {
+   "kind": "chapter",
+   "start": 130.663,
+   "n": 2,
+   "title": "الوضع البطيء – ردّد معي",
+   "sub": "Langsam sprechen",
+   "items": [
+    {
+     "t": 130.663,
+     "d": 7.973,
+     "text": "ثانيًا: الوضع البطيء. استمع إلى كل جملة، ثم ردّدها بصوت عالٍ.",
+     "voice": "AR"
+    }
+   ],
+   "end": 139.435
+  },
+  {
+   "kind": "slow",
+   "start": 139.435,
+   "items": [
+    {
+     "t": 139.435,
+     "d": 3.952,
+     "text": "Guten Abend und herzlich willkommen zum Elternabend.",
+     "voice": "B",
+     "ar": "مساء الخير وأهلًا بكم في اجتماع أولياء الأمور.",
+     "sp": "B",
+     "k": 0,
+     "total": 11,
+     "pause_t": 143.387,
+     "pause_d": 3.557
+    },
+    {
+     "t": 147.244,
+     "d": 4.65,
+     "text": "Guten Abend. Ich bin Samir, der Vater von Lina aus der Sonnengruppe.",
+     "voice": "A",
+     "ar": "مساء الخير. أنا سمير، والد لينا من مجموعة الشمس.",
+     "sp": "A",
+     "k": 1,
+     "total": 11,
+     "pause_t": 151.894,
+     "pause_d": 4.185
+    },
+    {
+     "t": 156.379,
+     "d": 3.227,
+     "text": "Das freut mich. Wie kommt sie in der Gruppe zurecht?",
+     "voice": "A",
+     "ar": "هذا يسعدني. كيف تتأقلم في المجموعة؟",
+     "sp": "A",
+     "k": 2,
+     "total": 11,
+     "pause_t": 159.606,
+     "pause_d": 3.0
+    },
+    {
+     "t": 162.906,
+     "d": 4.545,
+     "text": "Und wie ist es mit dem Essen? Sie isst zu Hause kein Schweinefleisch.",
+     "voice": "A",
+     "ar": "وماذا عن الأكل؟ هي لا تأكل لحم الخنزير في البيت.",
+     "sp": "A",
+     "k": 3,
+     "total": 11,
+     "pause_t": 167.45,
+     "pause_d": 4.09
+    },
+    {
+     "t": 171.841,
+     "d": 3.994,
+     "text": "Bitte geben Sie ihr Hausschuhe, Wechselkleidung und eine Trinkflasche mit.",
+     "voice": "B",
+     "ar": "من فضلك أعطها نعالًا للبيت وملابس بديلة وزجاجة ماء.",
+     "sp": "B",
+     "k": 4,
+     "total": 11,
+     "pause_t": 175.835,
+     "pause_d": 3.595
+    },
+    {
+     "t": 179.73,
+     "d": 4.839,
+     "text": "Dann rufen Sie uns bitte bis acht Uhr an und melden Sie Lina krank.",
+     "voice": "B",
+     "ar": "عندها اتصل بنا حتى الساعة الثامنة وأبلغ عن مرض لينا.",
+     "sp": "B",
+     "k": 5,
+     "total": 11,
+     "pause_t": 184.569,
+     "pause_d": 4.355
+    },
+    {
+     "t": 189.224,
+     "d": 5.566,
+     "text": "Wenn sie einen Tag lang kein Fieber hat. Bei manchen Krankheiten brauchen wir ein Attest.",
+     "voice": "B",
+     "ar": "عندما لا تكون عندها حمّى ليوم كامل. في بعض الأمراض نحتاج إلى شهادة طبية.",
+     "sp": "B",
+     "k": 6,
+     "total": 11,
+     "pause_t": 194.79,
+     "pause_d": 5.009
+    },
+    {
+     "t": 200.099,
+     "d": 6.648,
+     "text": "Ja, im Frühling machen wir einen Ausflug zum Bauernhof. Dafür brauchen wir eine Einverständniserklärung.",
+     "voice": "B",
+     "ar": "نعم، في الربيع سنقوم برحلة إلى المزرعة. لذلك نحتاج إلى إذن مكتوب.",
+     "sp": "B",
+     "k": 7,
+     "total": 11,
+     "pause_t": 206.747,
+     "pause_d": 5.983
+    },
+    {
+     "t": 213.031,
+     "d": 2.25,
+     "text": "Kann ich die Erklärung gleich unterschreiben?",
+     "voice": "A",
+     "ar": "هل أستطيع توقيع الإذن الآن؟",
+     "sp": "A",
+     "k": 8,
+     "total": 11,
+     "pause_t": 215.281,
+     "pause_d": 3.0
+    },
+    {
+     "t": 218.581,
+     "d": 3.763,
+     "text": "Ich habe leider wenig Zeit, aber ich kann beim Fest helfen.",
+     "voice": "A",
+     "ar": "للأسف وقتي ضيق، لكن أستطيع المساعدة في الحفل.",
+     "sp": "A",
+     "k": 9,
+     "total": 11,
+     "pause_t": 222.344,
+     "pause_d": 3.387
+    },
+    {
+     "t": 226.031,
+     "d": 2.946,
+     "text": "Gern. Wann ist der nächste Elternabend?",
+     "voice": "A",
+     "ar": "بكل سرور. متى سيكون اجتماع أولياء الأمور القادم؟",
+     "sp": "A",
+     "k": 10,
+     "total": 11,
+     "pause_t": 228.977,
+     "pause_d": 3.0
+    }
+   ],
+   "end": 232.277
+  },
+  {
+   "kind": "chapter",
+   "start": 232.277,
+   "n": 3,
+   "title": "عبارات مهمة",
+   "sub": "Wichtige Wörter & Sätze",
+   "items": [
+    {
+     "t": 232.277,
+     "d": 6.895,
+     "text": "ثالثًا: عبارات مهمة. لنتعلّم عشر عبارات تحتاجها في الروضة.",
+     "voice": "AR"
+    }
+   ],
+   "end": 239.972
+  },
+  {
+   "kind": "phrases",
+   "start": 239.972,
+   "items": [
+    {
+     "k": 0,
+     "total": 10,
+     "de": "der Elternabend",
+     "ar": "اجتماع أولياء الأمور في الروضة أو المدرسة.",
+     "note": "",
+     "ex": "Der Elternabend beginnt um sieben Uhr.",
+     "t": 239.972,
+     "de_clip": {
+      "t": 239.972,
+      "d": 0.902,
+      "text": "der Elternabend",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 241.373,
+      "d": 4.352,
+      "text": "اجتماع أولياء الأمور في الروضة أو المدرسة.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 246.226,
+      "d": 2.249,
+      "text": "Der Elternabend beginnt um sieben Uhr.",
+      "voice": "B"
+     },
+     "d": 9.403
+    },
+    {
+     "k": 1,
+     "total": 10,
+     "de": "die Kita",
+     "ar": "الحضانة أو الروضة، اختصار كلمة Kindertagesstätte.",
+     "note": "",
+     "ex": "Mein Sohn geht in die Kita.",
+     "t": 249.375,
+     "de_clip": {
+      "t": 249.375,
+      "d": 0.659,
+      "text": "die Kita",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 250.533,
+      "d": 4.794,
+      "text": "الحضانة أو الروضة، اختصار كلمة Kindertagesstätte.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 255.828,
+      "d": 1.368,
+      "text": "Mein Sohn geht in die Kita.",
+      "voice": "B"
+     },
+     "d": 8.72
+    },
+    {
+     "k": 2,
+     "total": 10,
+     "de": "die Erzieherin",
+     "ar": "المربّية في الروضة.",
+     "note": "",
+     "ex": "Die Erzieherin spielt mit den Kindern.",
+     "t": 258.095,
+     "de_clip": {
+      "t": 258.095,
+      "d": 0.884,
+      "text": "die Erzieherin",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 259.479,
+      "d": 2.073,
+      "text": "المربّية في الروضة.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 262.052,
+      "d": 1.921,
+      "text": "Die Erzieherin spielt mit den Kindern.",
+      "voice": "B"
+     },
+     "d": 6.778
+    },
+    {
+     "k": 3,
+     "total": 10,
+     "de": "zurechtkommen",
+     "ar": "يتأقلم، أو يتدبّر أمره.",
+     "note": "تسأل بها: كيف يتأقلم طفلي؟",
+     "ex": "Mein Sohn kommt gut in der Gruppe zurecht.",
+     "t": 264.873,
+     "de_clip": {
+      "t": 264.873,
+      "d": 0.795,
+      "text": "zurechtkommen",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 266.168,
+      "d": 6.231,
+      "text": "يتأقلم، أو يتدبّر أمره. تسأل بها: كيف يتأقلم طفلي؟",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 272.899,
+      "d": 2.136,
+      "text": "Mein Sohn kommt gut in der Gruppe zurecht.",
+      "voice": "B"
+     },
+     "d": 11.061
+    },
+    {
+     "k": 4,
+     "total": 10,
+     "de": "die Wechselkleidung",
+     "ar": "ملابس بديلة يتركها الطفل في الروضة.",
+     "note": "",
+     "ex": "Bitte geben Sie Wechselkleidung mit.",
+     "t": 275.934,
+     "de_clip": {
+      "t": 275.934,
+      "d": 0.997,
+      "text": "die Wechselkleidung",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 277.431,
+      "d": 3.893,
+      "text": "ملابس بديلة يتركها الطفل في الروضة.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 281.824,
+      "d": 1.595,
+      "text": "Bitte geben Sie Wechselkleidung mit.",
+      "voice": "B"
+     },
+     "d": 8.385
+    },
+    {
+     "k": 5,
+     "total": 10,
+     "de": "krank melden",
+     "ar": "يُبلغ الروضة أو المدرسة أن الطفل مريض.",
+     "note": "اتصل في الصباح قبل الموعد الذي تحدده الروضة.",
+     "ex": "Ich möchte meine Tochter krank melden.",
+     "t": 284.319,
+     "de_clip": {
+      "t": 284.319,
+      "d": 0.761,
+      "text": "krank melden",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 285.58,
+      "d": 9.458,
+      "text": "يُبلغ الروضة أو المدرسة أن الطفل مريض. اتصل في الصباح قبل الموعد الذي تحدده الروضة.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 295.538,
+      "d": 1.901,
+      "text": "Ich möchte meine Tochter krank melden.",
+      "voice": "B"
+     },
+     "d": 14.02
+    },
+    {
+     "k": 6,
+     "total": 10,
+     "de": "das Attest",
+     "ar": "شهادة طبية من الطبيب.",
+     "note": "",
+     "ex": "Für die Kita brauche ich ein Attest.",
+     "t": 298.339,
+     "de_clip": {
+      "t": 298.339,
+      "d": 0.661,
+      "text": "das Attest",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 299.499,
+      "d": 2.922,
+      "text": "شهادة طبية من الطبيب.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 302.921,
+      "d": 1.978,
+      "text": "Für die Kita brauche ich ein Attest.",
+      "voice": "B"
+     },
+     "d": 7.46
+    },
+    {
+     "k": 7,
+     "total": 10,
+     "de": "die Einverständniserklärung",
+     "ar": "إذن مكتوب وموقّع من ولي الأمر.",
+     "note": "",
+     "ex": "Hier ist die unterschriebene Einverständniserklärung.",
+     "t": 305.799,
+     "de_clip": {
+      "t": 305.799,
+      "d": 1.522,
+      "text": "die Einverständniserklärung",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 307.822,
+      "d": 3.624,
+      "text": "إذن مكتوب وموقّع من ولي الأمر.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 311.946,
+      "d": 3.126,
+      "text": "Hier ist die unterschriebene Einverständniserklärung.",
+      "voice": "B"
+     },
+     "d": 10.173
+    },
+    {
+     "k": 8,
+     "total": 10,
+     "de": "der Elternbeirat",
+     "ar": "مجلس أولياء الأمور، يساعد الروضة ويقترح الأفكار.",
+     "note": "",
+     "ex": "Der Elternbeirat plant das Sommerfest.",
+     "t": 315.972,
+     "de_clip": {
+      "t": 315.972,
+      "d": 1.046,
+      "text": "der Elternbeirat",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 317.518,
+      "d": 5.769,
+      "text": "مجلس أولياء الأمور، يساعد الروضة ويقترح الأفكار.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 323.787,
+      "d": 2.525,
+      "text": "Der Elternbeirat plant das Sommerfest.",
+      "voice": "B"
+     },
+     "d": 11.24
+    },
+    {
+     "k": 9,
+     "total": 10,
+     "de": "unterschreiben",
+     "ar": "يوقّع.",
+     "note": "",
+     "ex": "Bitte unterschreiben Sie hier.",
+     "t": 327.212,
+     "de_clip": {
+      "t": 327.212,
+      "d": 0.782,
+      "text": "unterschreiben",
+      "voice": "A"
+     },
+     "ar_clip": {
+      "t": 328.494,
+      "d": 0.711,
+      "text": "يوقّع.",
+      "voice": "AR"
+     },
+     "ex_clip": {
+      "t": 329.705,
+      "d": 1.36,
+      "text": "Bitte unterschreiben Sie hier.",
+      "voice": "B"
+     },
+     "d": 4.753
+    }
+   ],
+   "end": 331.965
+  },
+  {
+   "kind": "chapter",
+   "start": 331.965,
+   "n": 4,
+   "title": "اختبار سريع",
+   "sub": "Quiz",
+   "items": [
+    {
+     "t": 331.965,
+     "d": 6.786,
+     "text": "رابعًا: اختبار سريع. اختر الإجابة الصحيحة قبل انتهاء العدّ.",
+     "voice": "AR"
+    }
+   ],
+   "end": 339.551
+  },
+  {
+   "kind": "quiz",
+   "start": 339.551,
+   "items": [
+    {
+     "k": 0,
+     "total": 5,
+     "q": "كيف تقول إنك تريد إبلاغ الروضة بمرض طفلك؟",
+     "prompt": null,
+     "opts": [
+      "Ich möchte mein Kind krank melden.",
+      "Ich möchte mein Auto waschen.",
+      "Ich möchte ein Zimmer reservieren."
+     ],
+     "ans": 0,
+     "t": 339.551,
+     "q_clip": {
+      "t": 339.551,
+      "d": 6.693,
+      "text": "السؤال الأول. كيف تقول إنك تريد إبلاغ الروضة بمرض طفلك؟",
+      "voice": "AR"
+     },
+     "opt_clips": [
+      {
+       "t": 348.865,
+       "d": 1.581,
+       "text": "Ich möchte mein Kind krank melden.",
+       "voice": "A"
+      },
+      {
+       "t": 352.303,
+       "d": 1.238,
+       "text": "Ich möchte mein Auto waschen.",
+       "voice": "A"
+      },
+      {
+       "t": 355.364,
+       "d": 1.438,
+       "text": "Ich möchte ein Zimmer reservieren.",
+       "voice": "A"
+      }
+     ],
+     "count_t": 357.251,
+     "count_d": 5.0,
+     "ans_t": 362.251,
+     "ans_clip": {
+      "t": 366.028,
+      "d": 1.581,
+      "text": "Ich möchte mein Kind krank melden.",
+      "voice": "A"
+     },
+     "d": 29.258
+    },
+    {
+     "k": 1,
+     "total": 5,
+     "q": "ماذا تعني هذه الجملة؟",
+     "prompt": "Bitte geben Sie Wechselkleidung mit.",
+     "opts": [
+      "من فضلك أحضر ملابس بديلة.",
+      "من فضلك أحضر طعامًا للحفل.",
+      "من فضلك وقّع الإذن."
+     ],
+     "ans": 0,
+     "t": 368.809,
+     "q_clip": {
+      "t": 368.809,
+      "d": 4.264,
+      "text": "السؤال الثاني. ماذا تعني هذه الجملة؟",
+      "voice": "AR"
+     },
+     "p_clip": {
+      "t": 373.473,
+      "d": 1.532,
+      "text": "Bitte geben Sie Wechselkleidung mit.",
+      "voice": "A"
+     },
+     "opt_clips": [
+      {
+       "t": 377.726,
+       "d": 3.028,
+       "text": "من فضلك أحضر ملابس بديلة.",
+       "voice": "AR"
+      },
+      {
+       "t": 382.611,
+       "d": 3.043,
+       "text": "من فضلك أحضر طعامًا للحفل.",
+       "voice": "AR"
+      },
+      {
+       "t": 387.476,
+       "d": 2.032,
+       "text": "من فضلك وقّع الإذن.",
+       "voice": "AR"
+      }
+     ],
+     "count_t": 389.958,
+     "count_d": 5.0,
+     "ans_t": 394.958,
+     "ans_clip": {
+      "t": 398.734,
+      "d": 3.028,
+      "text": "من فضلك أحضر ملابس بديلة.",
+      "voice": "AR"
+     },
+     "d": 34.153
+    },
+    {
+     "k": 2,
+     "total": 5,
+     "q": "ماذا تعني هذه الكلمة؟",
+     "prompt": "das Attest",
+     "opts": [
+      "الدعوة",
+      "الشهادة الطبية",
+      "النعال"
+     ],
+     "ans": 1,
+     "t": 402.962,
+     "q_clip": {
+      "t": 402.962,
+      "d": 4.321,
+      "text": "السؤال الثالث. ماذا تعني هذه الكلمة؟",
+      "voice": "AR"
+     },
+     "p_clip": {
+      "t": 407.683,
+      "d": 0.661,
+      "text": "das Attest",
+      "voice": "A"
+     },
+     "opt_clips": [
+      {
+       "t": 411.065,
+       "d": 0.78,
+       "text": "الدعوة",
+       "voice": "AR"
+      },
+      {
+       "t": 413.702,
+       "d": 1.961,
+       "text": "الشهادة الطبية",
+       "voice": "AR"
+      },
+      {
+       "t": 417.485,
+       "d": 0.782,
+       "text": "النعال",
+       "voice": "AR"
+      }
+     ],
+     "count_t": 418.717,
+     "count_d": 5.0,
+     "ans_t": 423.717,
+     "ans_clip": {
+      "t": 426.438,
+      "d": 1.961,
+      "text": "الشهادة الطبية",
+      "voice": "AR"
+     },
+     "d": 26.637
+    },
+    {
+     "k": 3,
+     "total": 5,
+     "q": "أي وثيقة توقّعها قبل رحلة الروضة؟",
+     "prompt": null,
+     "opts": [
+      "die Einverständniserklärung",
+      "die Speisekarte",
+      "die Fahrkarte"
+     ],
+     "ans": 0,
+     "t": 429.599,
+     "q_clip": {
+      "t": 429.599,
+      "d": 5.971,
+      "text": "السؤال الرابع. أي وثيقة توقّعها قبل رحلة الروضة؟",
+      "voice": "AR"
+     },
+     "opt_clips": [
+      {
+       "t": 438.192,
+       "d": 1.522,
+       "text": "die Einverständniserklärung",
+       "voice": "A"
+      },
+      {
+       "t": 441.571,
+       "d": 0.883,
+       "text": "die Speisekarte",
+       "voice": "A"
+      },
+      {
+       "t": 444.276,
+       "d": 0.657,
+       "text": "die Fahrkarte",
+       "voice": "A"
+      }
+     ],
+     "count_t": 445.384,
+     "count_d": 5.0,
+     "ans_t": 450.384,
+     "ans_clip": {
+      "t": 454.16,
+      "d": 1.522,
+      "text": "die Einverständniserklärung",
+      "voice": "A"
+     },
+     "d": 27.284
+    },
+    {
+     "k": 4,
+     "total": 5,
+     "q": "كيف تسأل: متى سيكون اجتماع أولياء الأمور القادم؟",
+     "prompt": null,
+     "opts": [
+      "Wann ist der nächste Elternabend?",
+      "Wie heißt der nächste Elternabend?",
+      "Wo wohnt der nächste Elternabend?"
+     ],
+     "ans": 0,
+     "t": 456.883,
+     "q_clip": {
+      "t": 456.883,
+      "d": 7.342,
+      "text": "السؤال الخامس. كيف تسأل: متى سيكون اجتماع أولياء الأمور القادم؟",
+      "voice": "AR"
+     },
+     "opt_clips": [
+      {
+       "t": 466.846,
+       "d": 1.685,
+       "text": "Wann ist der nächste Elternabend?",
+       "voice": "A"
+      },
+      {
+       "t": 470.387,
+       "d": 1.573,
+       "text": "Wie heißt der nächste Elternabend?",
+       "voice": "A"
+      },
+      {
+       "t": 473.783,
+       "d": 1.535,
+       "text": "Wo wohnt der nächste Elternabend?",
+       "voice": "A"
+      }
+     ],
+     "count_t": 475.768,
+     "count_d": 5.0,
+     "ans_t": 480.768,
+     "ans_clip": {
+      "t": 484.544,
+      "d": 1.685,
+      "text": "Wann ist der nächste Elternabend?",
+      "voice": "A"
+     },
+     "d": 30.546
+    }
+   ],
+   "end": 487.429
+  },
+  {
+   "kind": "outro",
+   "start": 487.429,
+   "items": [
+    {
+     "t": 487.729,
+     "d": 7.532,
+     "text": "شكرًا لك! تابع القناة لتتعلّم الألمانية كل أسبوع، وزُر موقعنا.",
+     "voice": "AR"
+    }
+   ],
+   "end": 497.76
+  }
+ ]
+}
