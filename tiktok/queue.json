@@ -170,5 +170,14 @@
     "caption": "🇩🇪 Mein Handyakku ist fast leer. — بطارية هاتفي على وشك النفاد. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "scheduled",
     "scheduled_at": "2026-12-30"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "23:00",
+    "type": "regular",
+    "file": "buffer/2027-01-05/ich_muss_noch_die_waesche_waschen.mp4",
+    "sentence": "Ich muss noch die Wäsche waschen.",
+    "caption": "🇩🇪 Ich muss noch die Wäsche waschen. — لا يزال عليّ أن أغسل الملابس. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "pending"
   }
 ]
