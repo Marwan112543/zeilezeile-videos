@@ -158,7 +158,8 @@
     "file": "buffer/2026-12-31/ich_komme_sofort.mp4",
     "sentence": "Ich komme sofort.",
     "caption": "🇩🇪 Ich komme sofort. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-30"
   },
   {
     "date": "2027-01-04",
@@ -167,6 +168,7 @@
     "file": "buffer/2027-01-04/mein_handyakku_ist_fast_leer.mp4",
     "sentence": "Mein Handyakku ist fast leer.",
     "caption": "🇩🇪 Mein Handyakku ist fast leer. — بطارية هاتفي على وشك النفاد. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "scheduled",
+    "scheduled_at": "2026-12-30"
   }
 ]
