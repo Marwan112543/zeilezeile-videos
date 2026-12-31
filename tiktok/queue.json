@@ -179,5 +179,23 @@
     "sentence": "Ich muss noch die Wäsche waschen.",
     "caption": "🇩🇪 Ich muss noch die Wäsche waschen. — لا يزال عليّ أن أغسل الملابس. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "pending"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "23:00",
+    "type": "regular",
+    "file": "buffer/2027-01-06/ich_lerne_seit_einem_jahr_deutsch.mp4",
+    "sentence": "Ich lerne seit einem Jahr Deutsch.",
+    "caption": "🇩🇪 Ich lerne seit einem Jahr Deutsch. — أتعلم الألمانية منذ سنة. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "pending"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "20:00",
+    "type": "interactive",
+    "file": "buffer/2027-01-01/gute_besserung.mp4",
+    "sentence": "Gute Besserung!",
+    "caption": "🇩🇪 Gute Besserung! — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "pending"
   }
 ]
