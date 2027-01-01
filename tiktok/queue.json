@@ -197,5 +197,23 @@
     "sentence": "Gute Besserung!",
     "caption": "🇩🇪 Gute Besserung! — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "pending"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "23:00",
+    "type": "regular",
+    "file": "buffer/2027-01-07/ich_hole_das_paket_ab.mp4",
+    "sentence": "Ich hole das Paket ab.",
+    "caption": "🇩🇪 Ich hole das Paket ab. — سأستلم الطرد. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "20:00",
+    "type": "interactive",
+    "file": "buffer/2027-01-02/keine_ahnung.mp4",
+    "sentence": "Keine Ahnung.",
+    "caption": "🇩🇪 Keine Ahnung. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "pending"
   }
 ]
