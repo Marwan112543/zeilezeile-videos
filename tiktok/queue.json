@@ -177,7 +177,7 @@
     "type": "regular",
     "file": "buffer/2027-01-05/ich_muss_noch_die_waesche_waschen.mp4",
     "sentence": "Ich muss noch die Wäsche waschen.",
-    "caption": "🇩🇪 Ich muss noch die Wäsche waschen. — لا يزال عليّ أن أغسل الملابس. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "caption": "🇩🇪 Ich muss noch die Wäsche waschen. — لا يزال عليّ أن أغسل الملابس. ردّدها بصوت عالٍ 🔊\n📲 حمّل تطبيق ZeileZeile من Google Play\n#تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "pending"
   },
   {
@@ -186,7 +186,7 @@
     "type": "regular",
     "file": "buffer/2027-01-06/ich_lerne_seit_einem_jahr_deutsch.mp4",
     "sentence": "Ich lerne seit einem Jahr Deutsch.",
-    "caption": "🇩🇪 Ich lerne seit einem Jahr Deutsch. — أتعلم الألمانية منذ سنة. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "caption": "🇩🇪 Ich lerne seit einem Jahr Deutsch. — أتعلم الألمانية منذ سنة. ردّدها بصوت عالٍ 🔊\n📲 حمّل تطبيق ZeileZeile من Google Play\n#تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "pending"
   },
   {
@@ -196,7 +196,7 @@
     "file": "buffer/2027-01-01/gute_besserung.mp4",
     "sentence": "Gute Besserung!",
     "caption": "🇩🇪 Gute Besserung! — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "missed"
   },
   {
     "date": "2027-01-07",
@@ -204,7 +204,7 @@
     "type": "regular",
     "file": "buffer/2027-01-07/ich_hole_das_paket_ab.mp4",
     "sentence": "Ich hole das Paket ab.",
-    "caption": "🇩🇪 Ich hole das Paket ab. — سأستلم الطرد. ردّدها بصوت عالٍ 🔊 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "caption": "🇩🇪 Ich hole das Paket ab. — سأستلم الطرد. ردّدها بصوت عالٍ 🔊\n📲 حمّل تطبيق ZeileZeile من Google Play\n#تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
     "status": "pending"
   },
   {
@@ -214,6 +214,24 @@
     "file": "buffer/2027-01-02/keine_ahnung.mp4",
     "sentence": "Keine Ahnung.",
     "caption": "🇩🇪 Keine Ahnung. — شو معناها؟ 👀 اكتب A أو B أو C 👇 #تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
-    "status": "pending"
+    "status": "missed"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "20:00",
+    "type": "interactive",
+    "file": "buffer/2027-01-03/ich_bin_fertig.mp4",
+    "sentence": "Ich bin fertig.",
+    "caption": "🇩🇪 Ich bin fertig. — شو معناها؟ 👀 اكتب A أو B أو C 👇\n📲 حمّل تطبيق ZeileZeile من Google Play\n#تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "buffer"
+  },
+  {
+    "date": "2027-01-08",
+    "time": "23:00",
+    "type": "regular",
+    "file": "buffer/2027-01-08/der_kuehlschrank_ist_leer.mp4",
+    "sentence": "Der Kühlschrank ist leer.",
+    "caption": "🇩🇪 Der Kühlschrank ist leer. — الثلاجة فارغة. ردّدها بصوت عالٍ 🔊\n📲 حمّل تطبيق ZeileZeile من Google Play\n#تعلم_الالمانية #المانيا #العرب_في_المانيا #Deutsch #ZeileZeile",
+    "status": "buffer"
   }
 ]
